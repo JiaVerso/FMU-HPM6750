@@ -6,3 +6,5 @@ fp-info-cache
 *.kicad_prl
 .DS_Store
 Thumbs.db
+
+#auto_saved_files#
