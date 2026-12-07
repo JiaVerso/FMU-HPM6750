@@ -15,7 +15,7 @@ A Pixhawk-compatible flight controller built around the **HPMicro HPM6750IVM2**
 
 | Item | Value |
 | --- | --- |
-| MCU | HPM6750IVM2 — dual RISC-V, 816 MHz, 2 MB SRAM |
+| MCU | HPM6750IVM2 — dual RISC-V, 816 MHz, 2 MB SRAM | 
 | IMU | ICM-42688-P (SPI3) + BMI088 (SPI2, redundant) |
 | Baro / Mag | BMP390 / BMM350 (I2C3) |
 | Storage | 16 MB QSPI NOR (W25Q128), 32 KB FRAM, 2 × 8 KB EEPROM, microSD |
