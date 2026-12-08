@@ -41,7 +41,7 @@ FMU-HPM6750/
 ├─ FMU-H6750.kicad_pcb        # PCB layout (BGA-289 placed, unrouted)
 ├─ FMU_H6750.kicad_sym        # project symbol library
 └─ sym-lib-table              # library table
-```
+```   
 
 ## Pin assignment
 
